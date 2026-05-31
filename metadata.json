@@ -1,0 +1,6 @@
+{
+  "name": "FlowState AI",
+  "description": "Teman produktivitas minimalis Anda untuk memecah proyek besar menjadi alur tugas kecil secara cerdas menggunakan AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
